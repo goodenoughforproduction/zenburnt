@@ -1,0 +1,7 @@
+# Zenburn for Helix with a transparent background.
+# Inherits helix_zenburn.toml, which must be installed as "zenburnt".
+# The terminal's own background shows through.
+
+inherits = "zenburnt"
+
+"ui.background" = {}

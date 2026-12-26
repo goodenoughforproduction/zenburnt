@@ -12,6 +12,7 @@ The palette is based on the original Zenburn by Jani Nurminen:
 | [Alacritty](https://alacritty.org) (>= 0.13) | `zenburn.toml` | `~/.config/alacritty/themes/zenburn.toml` |
 | [Zellij](https://zellij.dev) (>= 0.41) | `zenburn.kdl` | `~/.config/zellij/themes/zenburn.kdl` |
 | [Helix](https://helix-editor.com) | `helix_zenburn.toml` | `~/.config/helix/themes/zenburnt.toml` |
+| Helix, transparent background (inherits `zenburnt`) | `helix_zenburn_transparent.toml` | `~/.config/helix/themes/zenburnt_transparent.toml` |
 | [elio](https://github.com/elio-rs/elio) | `elio_zenburn.toml` | `~/.config/elio/theme.toml` |
 | Kiro CLI | `kiro_cli_zenburn.json` | `~/.kiro/themes/zenburn.json` |
 

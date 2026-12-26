@@ -16,6 +16,7 @@ def main [] {
   install-file zenburn.toml ~/.config/alacritty/themes/zenburn.toml
   install-file zenburn.kdl ~/.config/zellij/themes/zenburn.kdl
   install-file helix_zenburn.toml ~/.config/helix/themes/zenburnt.toml
+  install-file helix_zenburn_transparent.toml ~/.config/helix/themes/zenburnt_transparent.toml
   install-file kiro_cli_zenburn.json ~/.kiro/themes/zenburn.json
 
   # elio reads a single theme.toml, so keep a backup of any different one.
