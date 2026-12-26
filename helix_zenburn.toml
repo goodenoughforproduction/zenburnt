@@ -1,0 +1,118 @@
+# Zenburn for Helix
+# Palette based on the original Zenburn by Jani Nurminen.
+
+"ui.background" = { bg = "bg" }
+"ui.text" = "fg"
+"ui.text.focus" = { fg = "yellow", bg = "bg_plus1" }
+"ui.text.inactive" = "comment"
+"ui.virtual.whitespace" = "bg_plus2"
+"ui.virtual.ruler" = { bg = "bg_plus1" }
+"ui.virtual.indent-guide" = "bg_plus2"
+"ui.virtual.inlay-hint" = { fg = "comment" }
+"ui.virtual.jump-label" = { fg = "orange", modifiers = ["bold"] }
+
+"ui.cursor" = { fg = "bg", bg = "fg" }
+"ui.cursor.primary" = { fg = "bg", bg = "yellow" }
+"ui.cursor.match" = { fg = "yellow", bg = "bg_plus2", modifiers = ["bold"] }
+"ui.cursorline.primary" = { bg = "bg_plus1" }
+"ui.cursorline.secondary" = { bg = "bg_plus1" }
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+
+"ui.linenr" = { fg = "comment" }
+"ui.linenr.selected" = { fg = "yellow", bg = "bg_plus1" }
+
+"ui.statusline" = { fg = "fg", bg = "bg_plus1" }
+"ui.statusline.inactive" = { fg = "comment", bg = "bg_minus1" }
+"ui.statusline.normal" = { fg = "bg", bg = "blue", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "green", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "magenta", modifiers = ["bold"] }
+
+"ui.bufferline" = { fg = "comment", bg = "bg_minus1" }
+"ui.bufferline.active" = { fg = "yellow", bg = "bg" }
+"ui.bufferline.background" = { bg = "bg_minus1" }
+
+"ui.popup" = { fg = "fg", bg = "bg_plus1" }
+"ui.popup.info" = { fg = "fg", bg = "bg_plus1" }
+"ui.window" = { fg = "bg_plus2" }
+"ui.help" = { fg = "fg", bg = "bg_plus1" }
+"ui.menu" = { fg = "fg", bg = "bg_plus1" }
+"ui.menu.selected" = { fg = "yellow", bg = "bg_plus2" }
+"ui.menu.scroll" = { fg = "comment", bg = "bg_plus1" }
+
+"ui.highlight" = { bg = "bg_plus2" }
+"ui.debug.breakpoint" = { fg = "red" }
+"ui.debug.active" = { fg = "yellow" }
+
+"diagnostic.hint" = { underline = { color = "cyan", style = "curl" } }
+"diagnostic.info" = { underline = { color = "blue", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "yellow", style = "curl" } }
+"diagnostic.error" = { underline = { color = "red", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"hint" = { fg = "cyan" }
+"info" = { fg = "blue" }
+"warning" = { fg = "yellow" }
+"error" = { fg = "red" }
+
+"comment" = { fg = "comment", modifiers = ["italic"] }
+"string" = "red"
+"string.regexp" = "orange"
+"string.special" = "orange"
+"constant" = "fg_green"
+"constant.numeric" = "fg_green"
+"constant.builtin" = { fg = "fg_green", modifiers = ["bold"] }
+"constant.character.escape" = "orange"
+"variable" = "fg"
+"variable.builtin" = "cyan"
+"variable.parameter" = "fg"
+"variable.other.member" = "fg"
+"type" = "cyan"
+"type.builtin" = "cyan"
+"constructor" = "cyan"
+"function" = "yellow_dim"
+"function.builtin" = { fg = "yellow", modifiers = ["bold"] }
+"function.macro" = "orange"
+"keyword" = { fg = "yellow", modifiers = ["bold"] }
+"keyword.control" = { fg = "yellow", modifiers = ["bold"] }
+"keyword.directive" = "orange"
+"operator" = "fg"
+"punctuation" = "fg"
+"punctuation.delimiter" = "fg"
+"punctuation.bracket" = "fg"
+"label" = "orange"
+"namespace" = "cyan"
+"attribute" = "orange"
+"tag" = { fg = "yellow", modifiers = ["bold"] }
+"special" = "orange"
+
+"markup.heading" = { fg = "yellow", modifiers = ["bold"] }
+"markup.list" = "orange"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "blue", modifiers = ["underlined"] }
+"markup.link.text" = "cyan"
+"markup.quote" = { fg = "comment", modifiers = ["italic"] }
+"markup.raw" = "red"
+
+"diff.plus" = "green"
+"diff.minus" = "red"
+"diff.delta" = "orange"
+
+[palette]
+bg_minus1 = "#2b2b2b"
+bg = "#3f3f3f"
+bg_plus1 = "#4f4f4f"
+bg_plus2 = "#5f5f5f"
+selection = "#2f2f2f"
+fg = "#dcdccc"
+comment = "#7f9f7f"
+red = "#cc9393"
+orange = "#dfaf8f"
+yellow = "#f0dfaf"
+yellow_dim = "#efef8f"
+green = "#7f9f7f"
+fg_green = "#8fb28f"
+cyan = "#93e0e3"
+blue = "#8cd0d3"
+magenta = "#dc8cc3"

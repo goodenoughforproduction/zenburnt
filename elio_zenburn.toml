@@ -1,0 +1,115 @@
+# Zenburn for elio. Copy to ~/.config/elio/theme.toml or pass with --theme FILE.
+# Palette based on the original Zenburn by Jani Nurminen.
+# Extension, file and directory rules are omitted so elio's built-in ones apply.
+
+[palette]
+bg = "#3f3f3f"
+chrome = "#383838"
+chrome_alt = "#333333"
+chip_text = "#3f3f3f"
+panel = "#434343"
+panel_alt = "#3a3a3a"
+surface = "#4f4f4f"
+elevated = "#5f5f5f"
+border = "#5f5f5f"
+text = "#dcdccc"
+muted = "#7f9f7f"
+colored_names = false
+accent = "#f0dfaf"
+accent_soft = "#4a4a3a"
+accent_text = "#ffffef"
+selected_bg = "#2f2f2f"
+selected_border = "#f0dfaf"
+selection_bar = "#dfaf8f"
+yank_bar = "#7f9f7f"
+cut_bar = "#cc9393"
+progress_bar = "#8cd0d3"
+
+trash_bar = "#cc9393"
+restore_bar = "#8cd0d3"
+sidebar_active = "#2f2f2f"
+button_bg = "#4f4f4f"
+button_disabled_bg = "#3a3a3a"
+path_bg = "#383838"
+
+[focused_entry]
+bold = true
+italic = false
+underline = false
+reversed = false
+
+[preview.code]
+fg = "#dcdccc"
+bg = "#3a3a3a"
+selection_bg = "#2f2f2f"
+selection_fg = "#f0dfaf"
+caret = "#f0dfaf"
+line_highlight = "#4f4f4f"
+line_number = "#7f9f7f"
+comment = "#7f9f7f"
+string = "#cc9393"
+constant = "#8fb28f"
+keyword = "#f0dfaf"
+function = "#efef8f"
+type = "#93e0e3"
+parameter = "#dcdccc"
+tag = "#f0dfaf"
+operator = "#dcdccc"
+macro = "#dfaf8f"
+invalid = "#cc9393"
+
+[classes.directory]
+icon = "󰉋"
+color = "#8cd0d3"
+
+[classes.symlink_directory]
+icon = ""
+color = "#93e0e3"
+
+[classes.broken_symlink]
+icon = "󰌺"
+color = "#cc9393"
+
+[classes.code]
+icon = "󰆍"
+color = "#94bff3"
+
+[classes.config]
+icon = "󰒓"
+color = "#dc8cc3"
+
+[classes.document]
+icon = "󰈙"
+color = "#8fb28f"
+
+[classes.license]
+icon = "󰿃"
+color = "#f0dfaf"
+
+[classes.image]
+icon = "󰋩"
+color = "#93e0e3"
+
+[classes.audio]
+icon = "󰎆"
+color = "#e0cf9f"
+
+[classes.video]
+icon = ""
+color = "#ec93d3"
+
+[classes.archive]
+icon = "󰀼"
+color = "#dfaf8f"
+
+[classes.font]
+icon = "󰛖"
+color = "#dc8cc3"
+
+[classes.data]
+icon = "󰆼"
+color = "#7f9f7f"
+
+[classes.file]
+icon = "󰈔"
+color = "#dcdccc"

@@ -1,0 +1,18 @@
+// Zenburn for Zellij (legacy theme format, works on current versions)
+// Palette based on the original Zenburn by Jani Nurminen.
+
+themes {
+    zenburn {
+        fg "#dcdccc"
+        bg "#3f3f3f"
+        black "#4d4d4d"
+        red "#dca3a3"
+        green "#60b48a"
+        yellow "#f0dfaf"
+        blue "#94bff3"
+        magenta "#dc8cc3"
+        cyan "#8cd0d3"
+        white "#dcdccc"
+        orange "#dfaf8f"
+    }
+}

@@ -1,0 +1,37 @@
+# Zenburn for Alacritty (>= 0.13, TOML)
+# Palette based on the original Zenburn by Jani Nurminen.
+
+[colors.primary]
+background = "#3f3f3f"
+foreground = "#dcdccc"
+
+[colors.cursor]
+text = "#3f3f3f"
+cursor = "#dcdccc"
+
+[colors.selection]
+text = "#f0dfaf"
+background = "#506070"
+# text = "#2E4340"
+# background = "#CCDC90"
+
+[colors.normal]
+black = "#4d4d4d"
+# red = "#705050"
+red = "#E89393"
+green = "#60b48a"
+yellow = "#f0dfaf"
+blue = "#506070"
+magenta = "#dc8cc3"
+cyan = "#8cd0d3"
+white = "#dcdccc"
+
+[colors.bright]
+black = "#709080"
+red = "#dca3a3"
+green = "#c3bf9f"
+yellow = "#e0cf9f"
+blue = "#94bff3"
+magenta = "#ec93d3"
+cyan = "#93e0e3"
+white = "#ffffff"
