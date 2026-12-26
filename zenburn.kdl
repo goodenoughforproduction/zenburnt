@@ -1,18 +1,132 @@
-// Zenburn for Zellij (legacy theme format, works on current versions)
+// Zenburn for Zellij (component theme format, Zellij >= 0.41)
 // Palette based on the original Zenburn by Jani Nurminen.
+// Selection colors match zenburn.toml: text #f0dfaf on #506070.
 
 themes {
     zenburn {
-        fg "#dcdccc"
-        bg "#3f3f3f"
-        black "#4d4d4d"
-        red "#dca3a3"
-        green "#60b48a"
-        yellow "#f0dfaf"
-        blue "#94bff3"
-        magenta "#dc8cc3"
-        cyan "#8cd0d3"
-        white "#dcdccc"
-        orange "#dfaf8f"
+        text_unselected {
+            base "#dcdccc"
+            background "#3f3f3f"
+            emphasis_0 "#dfaf8f"
+            emphasis_1 "#8cd0d3"
+            emphasis_2 "#60b48a"
+            emphasis_3 "#dc8cc3"
+        }
+        text_selected {
+            base "#f0dfaf"
+            background "#506070"
+            emphasis_0 "#dfaf8f"
+            emphasis_1 "#8cd0d3"
+            emphasis_2 "#60b48a"
+            emphasis_3 "#dc8cc3"
+        }
+        ribbon_unselected {
+            base "#dcdccc"
+            background "#4d4d4d"
+            emphasis_0 "#dca3a3"
+            emphasis_1 "#f0dfaf"
+            emphasis_2 "#94bff3"
+            emphasis_3 "#dc8cc3"
+        }
+        ribbon_selected {
+            base "#3f3f3f"
+            background "#60b48a"
+            emphasis_0 "#dca3a3"
+            emphasis_1 "#4d4d4d"
+            emphasis_2 "#dc8cc3"
+            emphasis_3 "#94bff3"
+        }
+        table_title {
+            base "#60b48a"
+            background "#3f3f3f"
+            emphasis_0 "#dfaf8f"
+            emphasis_1 "#8cd0d3"
+            emphasis_2 "#60b48a"
+            emphasis_3 "#dc8cc3"
+        }
+        table_cell_unselected {
+            base "#dcdccc"
+            background "#4d4d4d"
+            emphasis_0 "#dfaf8f"
+            emphasis_1 "#8cd0d3"
+            emphasis_2 "#60b48a"
+            emphasis_3 "#dc8cc3"
+        }
+        table_cell_selected {
+            base "#f0dfaf"
+            background "#506070"
+            emphasis_0 "#dfaf8f"
+            emphasis_1 "#8cd0d3"
+            emphasis_2 "#60b48a"
+            emphasis_3 "#dc8cc3"
+        }
+        list_unselected {
+            base "#dcdccc"
+            background "#4d4d4d"
+            emphasis_0 "#dfaf8f"
+            emphasis_1 "#8cd0d3"
+            emphasis_2 "#60b48a"
+            emphasis_3 "#dc8cc3"
+        }
+        list_selected {
+            base "#f0dfaf"
+            background "#506070"
+            emphasis_0 "#dfaf8f"
+            emphasis_1 "#8cd0d3"
+            emphasis_2 "#60b48a"
+            emphasis_3 "#dc8cc3"
+        }
+        frame_unselected {
+            base "#4d4d4d"
+            background "#3f3f3f"
+            emphasis_0 "#dfaf8f"
+            emphasis_1 "#8cd0d3"
+            emphasis_2 "#60b48a"
+            emphasis_3 "#dc8cc3"
+        }
+        frame_selected {
+            base "#60b48a"
+            background "#3f3f3f"
+            emphasis_0 "#dfaf8f"
+            emphasis_1 "#8cd0d3"
+            emphasis_2 "#dc8cc3"
+            emphasis_3 "#94bff3"
+        }
+        frame_highlight {
+            base "#dfaf8f"
+            background "#3f3f3f"
+            emphasis_0 "#dc8cc3"
+            emphasis_1 "#dfaf8f"
+            emphasis_2 "#dfaf8f"
+            emphasis_3 "#dfaf8f"
+        }
+        exit_code_success {
+            base "#60b48a"
+            background "#3f3f3f"
+            emphasis_0 "#8cd0d3"
+            emphasis_1 "#4d4d4d"
+            emphasis_2 "#dc8cc3"
+            emphasis_3 "#94bff3"
+        }
+        exit_code_error {
+            base "#dca3a3"
+            background "#3f3f3f"
+            emphasis_0 "#f0dfaf"
+            emphasis_1 "#f0dfaf"
+            emphasis_2 "#f0dfaf"
+            emphasis_3 "#f0dfaf"
+        }
+        multiplayer_user_colors {
+            player_1 "#dc8cc3"
+            player_2 "#94bff3"
+            player_3 "#3f3f3f"
+            player_4 "#f0dfaf"
+            player_5 "#8cd0d3"
+            player_6 "#3f3f3f"
+            player_7 "#dca3a3"
+            player_8 "#3f3f3f"
+            player_9 "#3f3f3f"
+            player_10 "#3f3f3f"
+        }
     }
 }
